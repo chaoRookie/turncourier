@@ -10,7 +10,7 @@ require (
 	github.com/emersion/go-smtp v0.25.0
 	golang.org/x/sys v0.50.0
 	golang.org/x/term v0.48.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	modernc.org/sqlite v1.62.0
 )
 
